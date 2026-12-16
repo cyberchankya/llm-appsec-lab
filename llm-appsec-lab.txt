@@ -1,0 +1,15 @@
+llm-appsec-lab/
+├── README.md
+├── requirements.txt
+├── Makefile
+├── src/
+│   ├── __init__.py
+│   ├── canonicalizer.py
+│   ├── classifier.py
+│   ├── guardrails.py
+│   └── chatbot.py
+├── attacks/
+│   ├── __init__.py
+│   └── suite.py
+└── tests/
+    └── test_attack_suite.py
